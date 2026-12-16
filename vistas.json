@@ -1,35 +1,20 @@
 {
- "actualizado": "2026-12-16T01:45:40",
+ "actualizado": "2026-12-16T04:58:09",
  "propiedades": {
-  "89780": {
-   "id": "89780",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/89780/Casa-en-Alquiler-en-Aguado-342-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Aguado 342,  Bahía Blanca",
+  "96110": {
+   "id": "96110",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1000000,
+   "precio": 900000,
    "dormitorios": 2,
-   "inmobiliaria": "ALICIA CIUCCI SERVICIOS INMOBILIARIOS",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/e91a078207d1e8a6c0ac80b5ff4e0fb3.png",
-   "lat": -38.702166,
-   "lng": -62.27764199999999,
-   "visto_desde": "2026-07-31T22:28:38",
-   "nueva_en": null
-  },
-  "94205": {
-   "id": "94205",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Zelarrayan 950,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1200000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
-   "lat": -38.7087665,
-   "lng": -62.2753988,
-   "visto_desde": "2026-10-28T02:03:30",
-   "nueva_en": "2026-10-28T02:03:30"
+   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
+   "lat": -38.7114489,
+   "lng": -62.2467859,
+   "visto_desde": "2026-12-10T21:39:14",
+   "nueva_en": "2026-12-10T21:39:14"
   },
   "94206": {
    "id": "94206",
@@ -46,35 +31,20 @@
    "visto_desde": "2026-10-28T11:51:56",
    "nueva_en": "2026-10-28T11:51:56"
   },
-  "96110": {
-   "id": "96110",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
+  "66274": {
+   "id": "66274",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
-   "lat": -38.7114489,
-   "lng": -62.2467859,
-   "visto_desde": "2026-12-10T21:39:14",
-   "nueva_en": "2026-12-10T21:39:14"
-  },
-  "91352": {
-   "id": "91352",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/91352/Casa-en-Alquiler-en-Santa-Fe-548-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Santa Fe 548, Pedro Pico, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "U$S",
-   "precio": 1800,
-   "dormitorios": 3,
-   "inmobiliaria": "VICTORIA OJUNIAN",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/95eaf1fed61bf50183550595086bc1f7.jpeg",
-   "lat": -38.72968789999999,
-   "lng": -62.2687858,
-   "visto_desde": "2026-09-02T15:00:53",
-   "nueva_en": "2026-09-02T15:00:53"
+   "precio": 980000,
+   "dormitorios": 4,
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
+   "lat": -38.712185,
+   "lng": -62.2630871,
+   "visto_desde": "2026-11-05T18:34:05",
+   "nueva_en": "2026-11-05T18:34:05"
   },
   "18575": {
    "id": "18575",
@@ -106,35 +76,35 @@
    "visto_desde": "2026-10-09T12:18:42",
    "nueva_en": "2026-10-09T12:18:42"
   },
-  "66274": {
-   "id": "66274",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
+  "89780": {
+   "id": "89780",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/89780/Casa-en-Alquiler-en-Aguado-342-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Aguado 342,  Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 980000,
-   "dormitorios": 4,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
-   "lat": -38.712185,
-   "lng": -62.2630871,
-   "visto_desde": "2026-11-05T18:34:05",
-   "nueva_en": "2026-11-05T18:34:05"
+   "precio": 1000000,
+   "dormitorios": 2,
+   "inmobiliaria": "ALICIA CIUCCI SERVICIOS INMOBILIARIOS",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/e91a078207d1e8a6c0ac80b5ff4e0fb3.png",
+   "lat": -38.702166,
+   "lng": -62.27764199999999,
+   "visto_desde": "2026-07-31T22:28:38",
+   "nueva_en": null
   },
-  "94390": {
-   "id": "94390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+  "92850": {
+   "id": "92850",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
    "precio": 1500000,
    "dormitorios": 3,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
-   "lat": -38.7313882,
-   "lng": -62.2627596,
-   "visto_desde": "2026-11-01T12:20:57",
-   "nueva_en": "2026-11-01T12:20:57"
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
+   "lat": -38.703574,
+   "lng": -62.2660986,
+   "visto_desde": "2026-09-25T23:53:10",
+   "nueva_en": "2026-09-25T23:53:10"
   },
   "95258": {
    "id": "95258",
@@ -151,35 +121,35 @@
    "visto_desde": "2026-11-19T14:56:13",
    "nueva_en": "2026-11-19T14:56:13"
   },
-  "95776": {
-   "id": "95776",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/95776/Casa-en-Alquiler-en-Alvarado-990-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Alvarado 990, Universitario, Bahía Blanca",
+  "94205": {
+   "id": "94205",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Zelarrayan 950,  Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1600000,
-   "dormitorios": 3,
-   "inmobiliaria": "FURLONG INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79745713383aaa9ea5a394575864168b.jpeg",
-   "lat": -38.7067187,
-   "lng": -62.27339339999999,
-   "visto_desde": "2026-12-02T00:44:42",
-   "nueva_en": "2026-12-02T00:44:42"
+   "precio": 1200000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
+   "lat": -38.7087665,
+   "lng": -62.2753988,
+   "visto_desde": "2026-10-28T02:03:30",
+   "nueva_en": "2026-10-28T02:03:30"
   },
-  "92850": {
-   "id": "92850",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
+  "94390": {
+   "id": "94390",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
    "precio": 1500000,
    "dormitorios": 3,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
-   "lat": -38.703574,
-   "lng": -62.2660986,
-   "visto_desde": "2026-09-25T23:53:10",
-   "nueva_en": "2026-09-25T23:53:10"
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
+   "lat": -38.7313882,
+   "lng": -62.2627596,
+   "visto_desde": "2026-11-01T12:20:57",
+   "nueva_en": "2026-11-01T12:20:57"
   },
   "96345": {
    "id": "96345",
@@ -765,6 +735,21 @@
    "lng": null,
    "visto_desde": "2026-08-14T17:54:40",
    "nueva_en": "2026-08-14T17:54:40"
+  },
+  "91352": {
+   "id": "91352",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/91352/Casa-en-Alquiler-en-Santa-Fe-548-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Santa Fe 548, Pedro Pico, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "U$S",
+   "precio": 1800,
+   "dormitorios": 3,
+   "inmobiliaria": "VICTORIA OJUNIAN",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/95eaf1fed61bf50183550595086bc1f7.jpeg",
+   "lat": -38.72968789999999,
+   "lng": -62.2687858,
+   "visto_desde": "2026-09-02T15:00:53",
+   "nueva_en": "2026-09-02T15:00:53"
   },
   "92347": {
    "id": "92347",
@@ -2610,6 +2595,21 @@
    "lng": -62.23711660000001,
    "visto_desde": "2026-12-04T06:35:55",
    "nueva_en": "2026-12-04T06:35:55"
+  },
+  "95776": {
+   "id": "95776",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/95776/Casa-en-Alquiler-en-Alvarado-990-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Alvarado 990, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1600000,
+   "dormitorios": 3,
+   "inmobiliaria": "FURLONG INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79745713383aaa9ea5a394575864168b.jpeg",
+   "lat": -38.7067187,
+   "lng": -62.27339339999999,
+   "visto_desde": "2026-12-02T00:44:42",
+   "nueva_en": "2026-12-02T00:44:42"
   },
   "94361": {
    "id": "94361",

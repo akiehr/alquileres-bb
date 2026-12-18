@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-17T22:41:44",
+ "actualizado": "2026-12-18T01:59:17",
  "propiedades": {
+  "94390": {
+   "id": "94390",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1500000,
+   "dormitorios": 3,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
+   "lat": -38.7313882,
+   "lng": -62.2627596,
+   "visto_desde": "2026-11-01T12:20:57",
+   "nueva_en": "2026-11-01T12:20:57"
+  },
   "92850": {
    "id": "92850",
    "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
@@ -15,36 +30,6 @@
    "lng": -62.2660986,
    "visto_desde": "2026-09-25T23:53:10",
    "nueva_en": "2026-09-25T23:53:10"
-  },
-  "94206": {
-   "id": "94206",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
-   "lat": -38.7272249,
-   "lng": -62.2634674,
-   "visto_desde": "2026-10-28T11:51:56",
-   "nueva_en": "2026-10-28T11:51:56"
-  },
-  "16454": {
-   "id": "16454",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 850000,
-   "dormitorios": 3,
-   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
-   "lat": -38.7388768,
-   "lng": -62.2769225,
-   "visto_desde": "2026-12-07T17:55:43",
-   "nueva_en": "2026-12-07T17:55:43"
   },
   "96371": {
    "id": "96371",
@@ -61,20 +46,50 @@
    "visto_desde": "2026-12-16T16:29:55",
    "nueva_en": "2026-12-16T16:29:55"
   },
-  "94390": {
-   "id": "94390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+  "66274": {
+   "id": "66274",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1500000,
+   "precio": 980000,
+   "dormitorios": 4,
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
+   "lat": -38.712185,
+   "lng": -62.2630871,
+   "visto_desde": "2026-11-05T18:34:05",
+   "nueva_en": "2026-11-05T18:34:05"
+  },
+  "16454": {
+   "id": "16454",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 850000,
    "dormitorios": 3,
+   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
+   "lat": -38.7388768,
+   "lng": -62.2769225,
+   "visto_desde": "2026-12-07T17:55:43",
+   "nueva_en": "2026-12-07T17:55:43"
+  },
+  "94206": {
+   "id": "94206",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 900000,
+   "dormitorios": 2,
    "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
-   "lat": -38.7313882,
-   "lng": -62.2627596,
-   "visto_desde": "2026-11-01T12:20:57",
-   "nueva_en": "2026-11-01T12:20:57"
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
+   "lat": -38.7272249,
+   "lng": -62.2634674,
+   "visto_desde": "2026-10-28T11:51:56",
+   "nueva_en": "2026-10-28T11:51:56"
   },
   "96110": {
    "id": "96110",
@@ -105,21 +120,6 @@
    "lng": -62.2344634,
    "visto_desde": "2026-10-09T12:18:42",
    "nueva_en": "2026-10-09T12:18:42"
-  },
-  "66274": {
-   "id": "66274",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 980000,
-   "dormitorios": 4,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
-   "lat": -38.712185,
-   "lng": -62.2630871,
-   "visto_desde": "2026-11-05T18:34:05",
-   "nueva_en": "2026-11-05T18:34:05"
   },
   "96424": {
    "id": "96424",

@@ -1,21 +1,6 @@
 {
- "actualizado": "2026-12-18T16:39:09",
+ "actualizado": "2026-12-18T20:58:14",
  "propiedades": {
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 2500000,
-   "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
-  },
   "66274": {
    "id": "66274",
    "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
@@ -31,35 +16,20 @@
    "visto_desde": "2026-11-05T18:34:05",
    "nueva_en": "2026-11-05T18:34:05"
   },
-  "16454": {
-   "id": "16454",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 850000,
+   "precio": 2500000,
    "dormitorios": 3,
-   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
-   "lat": -38.7388768,
-   "lng": -62.2769225,
-   "visto_desde": "2026-12-07T17:55:43",
-   "nueva_en": "2026-12-07T17:55:43"
-  },
-  "96371": {
-   "id": "96371",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96371/Casa-en-Alquiler-en-Angel-Brunel-621-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Angel Brunel 621, Pedro Pico, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 890000,
-   "dormitorios": 2,
-   "inmobiliaria": "MARIA LORENA JESSENNE",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/54de31857b9550f257c4d6bcf1c62098.jpg",
-   "lat": -38.7315755,
-   "lng": -62.2693494,
-   "visto_desde": "2026-12-16T16:29:55",
-   "nueva_en": "2026-12-16T16:29:55"
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
   },
   "96110": {
    "id": "96110",
@@ -76,20 +46,20 @@
    "visto_desde": "2026-12-10T21:39:14",
    "nueva_en": "2026-12-10T21:39:14"
   },
-  "94205": {
-   "id": "94205",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
+  "94206": {
+   "id": "94206",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1100000,
+   "precio": 900000,
    "dormitorios": 2,
    "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
-   "lat": -38.7087665,
-   "lng": -62.2753988,
-   "visto_desde": "2026-10-28T02:03:30",
-   "nueva_en": "2026-10-28T02:03:30"
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
+   "lat": -38.7272249,
+   "lng": -62.2634674,
+   "visto_desde": "2026-10-28T11:51:56",
+   "nueva_en": "2026-10-28T11:51:56"
   },
   "94390": {
    "id": "94390",
@@ -106,20 +76,35 @@
    "visto_desde": "2026-11-01T12:20:57",
    "nueva_en": "2026-11-01T12:20:57"
   },
-  "94206": {
-   "id": "94206",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
+  "16454": {
+   "id": "16454",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 900000,
+   "precio": 850000,
+   "dormitorios": 3,
+   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
+   "lat": -38.7388768,
+   "lng": -62.2769225,
+   "visto_desde": "2026-12-07T17:55:43",
+   "nueva_en": "2026-12-07T17:55:43"
+  },
+  "94205": {
+   "id": "94205",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1100000,
    "dormitorios": 2,
    "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
-   "lat": -38.7272249,
-   "lng": -62.2634674,
-   "visto_desde": "2026-10-28T11:51:56",
-   "nueva_en": "2026-10-28T11:51:56"
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
+   "lat": -38.7087665,
+   "lng": -62.2753988,
+   "visto_desde": "2026-10-28T02:03:30",
+   "nueva_en": "2026-10-28T02:03:30"
   },
   "96487": {
    "id": "96487",
@@ -135,6 +120,36 @@
    "lng": -62.2079634,
    "visto_desde": "2026-12-18T16:39:09",
    "nueva_en": "2026-12-18T16:39:09"
+  },
+  "96505": {
+   "id": "96505",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96505/Casa-en-Alquiler-en-Panamá-1160-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Panamá 1160, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 850000,
+   "dormitorios": 2,
+   "inmobiliaria": "GABRIELA ADANSA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1896c4df64384ebcbdf16ca60e95f9ab.jpeg",
+   "lat": -38.6796213,
+   "lng": -62.3023777,
+   "visto_desde": "2026-12-18T20:58:14",
+   "nueva_en": "2026-12-18T20:58:14"
+  },
+  "96512": {
+   "id": "96512",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96512/Casa-en-Alquiler-en-Teresa-Asencio-78-Los-Chañares-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Teresa Asencio 78 , Los Chañares, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 18000000,
+   "dormitorios": null,
+   "inmobiliaria": "LOPEZ PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a33b9d108eba3da2e1cb18b4bb43135b.jpg",
+   "lat": -38.6856578,
+   "lng": -62.3360813,
+   "visto_desde": "2026-12-18T20:58:14",
+   "nueva_en": "2026-12-18T20:58:14"
   },
   "92595": {
    "id": "92595",
@@ -1441,6 +1456,21 @@
    "visto_desde": "2026-12-14T23:56:56",
    "nueva_en": "2026-12-14T23:56:56"
   },
+  "67919": {
+   "id": "67919",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/67919/Casa-en-Alquiler-en-Montevideo-753-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Montevideo 753, Pedro Pico, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 900000,
+   "dormitorios": 2,
+   "inmobiliaria": "INMOBILIARIA CRECER",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a6ae0181316f1e6d11ebcb01f85bd881.jpg",
+   "lat": -38.7360015,
+   "lng": -62.26232969999999,
+   "visto_desde": "2026-12-18T20:58:14",
+   "nueva_en": "2026-12-18T20:58:14"
+  },
   "94922": {
    "id": "94922",
    "url": "https://www.bahiablancapropiedades.com/propiedad/94922/Casa-en-Alquiler-en-Berutti-996-Pedro-Pico-Bahía-Blanca",
@@ -1620,21 +1650,6 @@
    "lng": -62.23497829999999,
    "visto_desde": "2026-08-11T16:02:27",
    "nueva_en": "2026-08-11T16:02:27"
-  },
-  "91114": {
-   "id": "91114",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/91114/Casa-en-Alquiler-en-Entre-Rios-1098-Mariano-Moreno-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Entre Rios 1098, Mariano Moreno, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1000000,
-   "dormitorios": 2,
-   "inmobiliaria": "SCOLARI INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/06c0e8adb4000252745fb7dabf7a9821.jpeg",
-   "lat": -38.7181476,
-   "lng": -62.29306539999999,
-   "visto_desde": "2026-08-25T11:30:34",
-   "nueva_en": "2026-08-25T11:30:34"
   },
   "92354": {
    "id": "92354",
@@ -2011,6 +2026,21 @@
    "visto_desde": "2026-12-10T21:39:14",
    "nueva_en": "2026-12-10T21:39:14"
   },
+  "96313": {
+   "id": "96313",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96313/Casa-en-Alquiler-en-Belgrano-4009-Molina-Campos-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Belgrano 4009, Molina Campos, Bahía Blanca",
+   "tipo": "Campo",
+   "moneda": "$",
+   "precio": 1600000,
+   "dormitorios": 2,
+   "inmobiliaria": "GONZALEZ CEñERA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/0e91ecdc0cc2c89eeb36b004dc0fc210.jpeg",
+   "lat": -38.68902240000001,
+   "lng": -62.2259724,
+   "visto_desde": "2026-12-18T20:58:14",
+   "nueva_en": "2026-12-18T20:58:14"
+  },
   "95880": {
    "id": "95880",
    "url": "https://www.bahiablancapropiedades.com/propiedad/95880/Casa-en-Alquiler-en-Fitz-Roy-1200-Colon-Bahía-Blanca",
@@ -2145,6 +2175,21 @@
    "lng": -62.27981359999999,
    "visto_desde": "2026-11-27T15:51:58",
    "nueva_en": "2026-11-27T15:51:58"
+  },
+  "16307": {
+   "id": "16307",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/16307/Casa-en-Alquiler-en-Lugones-358-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Lugones 358,  Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1000000,
+   "dormitorios": 3,
+   "inmobiliaria": "PRESTIGIO NEGOCIOS INMOBILIARIOS",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/aa89e57ec178782b1ed7120d905339bb.png",
+   "lat": -38.6940008,
+   "lng": -62.3084517,
+   "visto_desde": "2026-12-18T20:58:14",
+   "nueva_en": "2026-12-18T20:58:14"
   },
   "10884": {
    "id": "10884",
@@ -2445,21 +2490,6 @@
    "lng": -62.2531615,
    "visto_desde": "2026-10-26T11:54:32",
    "nueva_en": "2026-10-26T11:54:32"
-  },
-  "90390": {
-   "id": "90390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/90390/Casa-en-Alquiler-en-Esmeralda-3039-Ingeniero-White-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Esmeralda 3039, Ingeniero White, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 830000,
-   "dormitorios": 2,
-   "inmobiliaria": "SCOLARI INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/158728de066c937261ad508048eded25.jpeg",
-   "lat": -38.7675601,
-   "lng": -62.2688335,
-   "visto_desde": "2026-08-07T00:41:46",
-   "nueva_en": "2026-08-07T00:41:46"
   },
   "92953": {
    "id": "92953",

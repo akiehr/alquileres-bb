@@ -1,36 +1,6 @@
 {
- "actualizado": "2026-12-19T17:57:46",
+ "actualizado": "2026-12-19T20:47:56",
  "propiedades": {
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 2500000,
-   "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
-  },
-  "96110": {
-   "id": "96110",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
-   "lat": -38.7114489,
-   "lng": -62.2467859,
-   "visto_desde": "2026-12-10T21:39:14",
-   "nueva_en": "2026-12-10T21:39:14"
-  },
   "94206": {
    "id": "94206",
    "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
@@ -61,20 +31,35 @@
    "visto_desde": "2026-11-01T12:20:57",
    "nueva_en": "2026-11-01T12:20:57"
   },
-  "66274": {
-   "id": "66274",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 980000,
-   "dormitorios": 4,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
-   "lat": -38.712185,
-   "lng": -62.2630871,
-   "visto_desde": "2026-11-05T18:34:05",
-   "nueva_en": "2026-11-05T18:34:05"
+   "precio": 2500000,
+   "dormitorios": 3,
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
+  },
+  "96110": {
+   "id": "96110",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 900000,
+   "dormitorios": 2,
+   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
+   "lat": -38.7114489,
+   "lng": -62.2467859,
+   "visto_desde": "2026-12-10T21:39:14",
+   "nueva_en": "2026-12-10T21:39:14"
   },
   "94205": {
    "id": "94205",
@@ -106,6 +91,21 @@
    "visto_desde": "2026-12-07T17:55:43",
    "nueva_en": "2026-12-07T17:55:43"
   },
+  "66274": {
+   "id": "66274",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 980000,
+   "dormitorios": 4,
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
+   "lat": -38.712185,
+   "lng": -62.2630871,
+   "visto_desde": "2026-11-05T18:34:05",
+   "nueva_en": "2026-11-05T18:34:05"
+  },
   "96518": {
    "id": "96518",
    "url": "https://www.bahiablancapropiedades.com/propiedad/96518/Casa-en-Alquiler-en-TUCUMAN-600-Macrocentro-Bahía-Blanca",
@@ -120,6 +120,21 @@
    "lng": -62.28075719999999,
    "visto_desde": "2026-12-19T17:57:46",
    "nueva_en": "2026-12-19T17:57:46"
+  },
+  "96521": {
+   "id": "96521",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96521/Casa-en-Alquiler-en-Pesquero-Narwall-3015-Villa-Esperanza-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Pesquero Narwall 3015, Villa Esperanza, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 550000,
+   "dormitorios": 2,
+   "inmobiliaria": "VALERIA GUZMAN INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/09fac2d522d15dda5a670ceffa1cdbb1.jpeg",
+   "lat": -38.7470885,
+   "lng": -62.2372434,
+   "visto_desde": "2026-12-19T20:47:56",
+   "nueva_en": "2026-12-19T20:47:56"
   },
   "94228": {
    "id": "94228",

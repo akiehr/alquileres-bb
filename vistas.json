@@ -1,36 +1,6 @@
 {
- "actualizado": "2026-12-18T20:58:14",
+ "actualizado": "2026-12-19T00:16:30",
  "propiedades": {
-  "66274": {
-   "id": "66274",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 980000,
-   "dormitorios": 4,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
-   "lat": -38.712185,
-   "lng": -62.2630871,
-   "visto_desde": "2026-11-05T18:34:05",
-   "nueva_en": "2026-11-05T18:34:05"
-  },
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 2500000,
-   "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
-  },
   "96110": {
    "id": "96110",
    "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
@@ -46,20 +16,35 @@
    "visto_desde": "2026-12-10T21:39:14",
    "nueva_en": "2026-12-10T21:39:14"
   },
-  "94206": {
-   "id": "94206",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
+  "94205": {
+   "id": "94205",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 900000,
+   "precio": 1100000,
    "dormitorios": 2,
    "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
-   "lat": -38.7272249,
-   "lng": -62.2634674,
-   "visto_desde": "2026-10-28T11:51:56",
-   "nueva_en": "2026-10-28T11:51:56"
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
+   "lat": -38.7087665,
+   "lng": -62.2753988,
+   "visto_desde": "2026-10-28T02:03:30",
+   "nueva_en": "2026-10-28T02:03:30"
+  },
+  "66274": {
+   "id": "66274",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en RODRIGUEZ 442, Macrocentro, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 980000,
+   "dormitorios": 4,
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/92c55ac1462937c58fbad55ddea031fc.jpg",
+   "lat": -38.712185,
+   "lng": -62.2630871,
+   "visto_desde": "2026-11-05T18:34:05",
+   "nueva_en": "2026-11-05T18:34:05"
   },
   "94390": {
    "id": "94390",
@@ -76,6 +61,36 @@
    "visto_desde": "2026-11-01T12:20:57",
    "nueva_en": "2026-11-01T12:20:57"
   },
+  "94206": {
+   "id": "94206",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 900000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
+   "lat": -38.7272249,
+   "lng": -62.2634674,
+   "visto_desde": "2026-10-28T11:51:56",
+   "nueva_en": "2026-10-28T11:51:56"
+  },
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 2500000,
+   "dormitorios": 3,
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
+  },
   "16454": {
    "id": "16454",
    "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
@@ -90,21 +105,6 @@
    "lng": -62.2769225,
    "visto_desde": "2026-12-07T17:55:43",
    "nueva_en": "2026-12-07T17:55:43"
-  },
-  "94205": {
-   "id": "94205",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1100000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
-   "lat": -38.7087665,
-   "lng": -62.2753988,
-   "visto_desde": "2026-10-28T02:03:30",
-   "nueva_en": "2026-10-28T02:03:30"
   },
   "96487": {
    "id": "96487",

@@ -1,35 +1,35 @@
 {
- "actualizado": "2026-12-19T11:15:11",
+ "actualizado": "2026-12-19T17:57:46",
  "propiedades": {
-  "94390": {
-   "id": "94390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1500000,
+   "precio": 2500000,
    "dormitorios": 3,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
-   "lat": -38.7313882,
-   "lng": -62.2627596,
-   "visto_desde": "2026-11-01T12:20:57",
-   "nueva_en": "2026-11-01T12:20:57"
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
   },
-  "94205": {
-   "id": "94205",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
+  "96110": {
+   "id": "96110",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1100000,
+   "precio": 900000,
    "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
-   "lat": -38.7087665,
-   "lng": -62.2753988,
-   "visto_desde": "2026-10-28T02:03:30",
-   "nueva_en": "2026-10-28T02:03:30"
+   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
+   "lat": -38.7114489,
+   "lng": -62.2467859,
+   "visto_desde": "2026-12-10T21:39:14",
+   "nueva_en": "2026-12-10T21:39:14"
   },
   "94206": {
    "id": "94206",
@@ -46,6 +46,21 @@
    "visto_desde": "2026-10-28T11:51:56",
    "nueva_en": "2026-10-28T11:51:56"
   },
+  "94390": {
+   "id": "94390",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1500000,
+   "dormitorios": 3,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
+   "lat": -38.7313882,
+   "lng": -62.2627596,
+   "visto_desde": "2026-11-01T12:20:57",
+   "nueva_en": "2026-11-01T12:20:57"
+  },
   "66274": {
    "id": "66274",
    "url": "https://www.bahiablancapropiedades.com/propiedad/66274/Casa-en-Alquiler-en-RODRIGUEZ-442-Macrocentro-Bahía-Blanca",
@@ -61,20 +76,20 @@
    "visto_desde": "2026-11-05T18:34:05",
    "nueva_en": "2026-11-05T18:34:05"
   },
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
+  "94205": {
+   "id": "94205",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 2500000,
-   "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
+   "precio": 1100000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
+   "lat": -38.7087665,
+   "lng": -62.2753988,
+   "visto_desde": "2026-10-28T02:03:30",
+   "nueva_en": "2026-10-28T02:03:30"
   },
   "16454": {
    "id": "16454",
@@ -91,20 +106,20 @@
    "visto_desde": "2026-12-07T17:55:43",
    "nueva_en": "2026-12-07T17:55:43"
   },
-  "96110": {
-   "id": "96110",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
+  "96518": {
+   "id": "96518",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96518/Casa-en-Alquiler-en-TUCUMAN-600-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en TUCUMAN 600, Macrocentro, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
-   "lat": -38.7114489,
-   "lng": -62.2467859,
-   "visto_desde": "2026-12-10T21:39:14",
-   "nueva_en": "2026-12-10T21:39:14"
+   "precio": 1800000,
+   "dormitorios": 3,
+   "inmobiliaria": "LARRABURU & ASOCIADOS CONSULTORA INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/beb4794bcf540c1cbdc8e902ff893a19.jpeg",
+   "lat": -38.719294,
+   "lng": -62.28075719999999,
+   "visto_desde": "2026-12-19T17:57:46",
+   "nueva_en": "2026-12-19T17:57:46"
   },
   "94228": {
    "id": "94228",

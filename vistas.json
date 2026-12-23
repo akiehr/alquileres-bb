@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-23T12:54:03",
+ "actualizado": "2026-12-23T17:46:21",
  "propiedades": {
-  "94205": {
-   "id": "94205",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
+  "94044": {
+   "id": "94044",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en ALEM 557, Universitario, Bahía Blanca",
    "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1100000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
-   "lat": -38.7087665,
-   "lng": -62.2753988,
-   "visto_desde": "2026-10-28T02:03:30",
-   "nueva_en": "2026-10-28T02:03:30"
+   "moneda": "U$S",
+   "precio": 2300,
+   "dormitorios": null,
+   "inmobiliaria": "FILIPPONE PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/7c89e7af11de8d9a90521c4146ef1383.jpeg",
+   "lat": -38.7090627,
+   "lng": -62.2641456,
+   "visto_desde": "2026-10-23T15:40:11",
+   "nueva_en": "2026-10-23T15:40:11"
   },
   "94390": {
    "id": "94390",
@@ -46,20 +46,20 @@
    "visto_desde": "2026-12-23T12:54:03",
    "nueva_en": "2026-12-23T12:54:03"
   },
-  "94206": {
-   "id": "94206",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
+  "92850": {
+   "id": "92850",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
-   "lat": -38.7272249,
-   "lng": -62.2634674,
-   "visto_desde": "2026-10-28T11:51:56",
-   "nueva_en": "2026-10-28T11:51:56"
+   "precio": 1400000,
+   "dormitorios": 3,
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
+   "lat": -38.703574,
+   "lng": -62.2660986,
+   "visto_desde": "2026-09-25T23:53:10",
+   "nueva_en": "2026-09-25T23:53:10"
   },
   "66274": {
    "id": "66274",
@@ -91,35 +91,20 @@
    "visto_desde": "2026-12-10T21:39:14",
    "nueva_en": "2026-12-10T21:39:14"
   },
-  "92850": {
-   "id": "92850",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
+  "94206": {
+   "id": "94206",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1400000,
-   "dormitorios": 3,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
-   "lat": -38.703574,
-   "lng": -62.2660986,
-   "visto_desde": "2026-09-25T23:53:10",
-   "nueva_en": "2026-09-25T23:53:10"
-  },
-  "94044": {
-   "id": "94044",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en ALEM 557, Universitario, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "U$S",
-   "precio": 2300,
-   "dormitorios": null,
-   "inmobiliaria": "FILIPPONE PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/7c89e7af11de8d9a90521c4146ef1383.jpeg",
-   "lat": -38.7090627,
-   "lng": -62.2641456,
-   "visto_desde": "2026-10-23T15:40:11",
-   "nueva_en": "2026-10-23T15:40:11"
+   "precio": 900000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
+   "lat": -38.7272249,
+   "lng": -62.2634674,
+   "visto_desde": "2026-10-28T11:51:56",
+   "nueva_en": "2026-10-28T11:51:56"
   },
   "16454": {
    "id": "16454",
@@ -135,6 +120,21 @@
    "lng": -62.2769225,
    "visto_desde": "2026-12-07T17:55:43",
    "nueva_en": "2026-12-07T17:55:43"
+  },
+  "94205": {
+   "id": "94205",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1100000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
+   "lat": -38.7087665,
+   "lng": -62.2753988,
+   "visto_desde": "2026-10-28T02:03:30",
+   "nueva_en": "2026-10-28T02:03:30"
   },
   "95880": {
    "id": "95880",
@@ -646,21 +646,6 @@
    "visto_desde": "2026-10-29T23:07:33",
    "nueva_en": "2026-10-29T23:07:33"
   },
-  "96494": {
-   "id": "96494",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96494/Casa-en-Alquiler-en-3-De-Febrero-1300-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en 3 De Febrero 1300,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 750000,
-   "dormitorios": 2,
-   "inmobiliaria": "CASALI PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/ff7cf5175911f8e2900074914e314ed0.jpg",
-   "lat": -38.72212260000001,
-   "lng": -62.2408895,
-   "visto_desde": "2026-12-22T17:52:44",
-   "nueva_en": "2026-12-22T17:52:44"
-  },
   "96451": {
    "id": "96451",
    "url": "https://www.bahiablancapropiedades.com/propiedad/96451/Casa-en-Alquiler-en-Pedro-Pico-862-Pedro-Pico-Bahía-Blanca",
@@ -787,7 +772,7 @@
    "titulo": "Casa en Alquiler en Cordoba 3500,  Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1900000,
+   "precio": 2000000,
    "dormitorios": 4,
    "inmobiliaria": "PANCIROLI BRUNY PROPIEDADES",
    "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/60b311a19df34d3405cbdf2608c956cd.jpeg",
@@ -885,21 +870,6 @@
    "lng": -62.2575058,
    "visto_desde": "2026-12-22T23:43:32",
    "nueva_en": "2026-12-22T23:43:32"
-  },
-  "96556": {
-   "id": "96556",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96556/Casa-en-Alquiler-en-Thompson-858-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 858,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1500000,
-   "dormitorios": 3,
-   "inmobiliaria": "CASTAñO PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/fec537fed61c94d4ec2660bb25d0d922.jpeg",
-   "lat": -38.7307532,
-   "lng": -62.2630704,
-   "visto_desde": "2026-12-21T20:06:25",
-   "nueva_en": "2026-12-21T20:06:25"
   },
   "52582": {
    "id": "52582",

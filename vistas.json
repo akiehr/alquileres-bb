@@ -1,20 +1,20 @@
 {
- "actualizado": "2026-12-26T12:09:14",
+ "actualizado": "2026-12-26T18:30:43",
  "propiedades": {
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
+  "94390": {
+   "id": "94390",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 2500000,
+   "precio": 1500000,
    "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
+   "lat": -38.7313882,
+   "lng": -62.2627596,
+   "visto_desde": "2026-11-01T12:20:57",
+   "nueva_en": "2026-11-01T12:20:57"
   },
   "96110": {
    "id": "96110",
@@ -31,51 +31,6 @@
    "visto_desde": "2026-12-10T21:39:14",
    "nueva_en": "2026-12-10T21:39:14"
   },
-  "94390": {
-   "id": "94390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1500000,
-   "dormitorios": 3,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
-   "lat": -38.7313882,
-   "lng": -62.2627596,
-   "visto_desde": "2026-11-01T12:20:57",
-   "nueva_en": "2026-11-01T12:20:57"
-  },
-  "94206": {
-   "id": "94206",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
-   "lat": -38.7272249,
-   "lng": -62.2634674,
-   "visto_desde": "2026-10-28T11:51:56",
-   "nueva_en": "2026-10-28T11:51:56"
-  },
-  "96638": {
-   "id": "96638",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96638/Casa-en-Alquiler-en-Colombia-917-Villa-Floresta-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Colombia 917, Villa Floresta, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1200000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1ee4e19b9ace6f0ac6f9b91671cafb42.jpg",
-   "lat": -38.6943401,
-   "lng": -62.2712044,
-   "visto_desde": "2026-12-23T12:54:03",
-   "nueva_en": "2026-12-23T12:54:03"
-  },
   "16454": {
    "id": "16454",
    "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
@@ -90,21 +45,6 @@
    "lng": -62.2769225,
    "visto_desde": "2026-12-07T17:55:43",
    "nueva_en": "2026-12-07T17:55:43"
-  },
-  "94044": {
-   "id": "94044",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en ALEM 557, Universitario, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "U$S",
-   "precio": 2300,
-   "dormitorios": null,
-   "inmobiliaria": "FILIPPONE PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/7c89e7af11de8d9a90521c4146ef1383.jpeg",
-   "lat": -38.7090627,
-   "lng": -62.2641456,
-   "visto_desde": "2026-10-23T15:40:11",
-   "nueva_en": "2026-10-23T15:40:11"
   },
   "94205": {
    "id": "94205",
@@ -121,6 +61,36 @@
    "visto_desde": "2026-10-28T02:03:30",
    "nueva_en": "2026-10-28T02:03:30"
   },
+  "94044": {
+   "id": "94044",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en ALEM 557, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "U$S",
+   "precio": 2300,
+   "dormitorios": null,
+   "inmobiliaria": "FILIPPONE PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/7c89e7af11de8d9a90521c4146ef1383.jpeg",
+   "lat": -38.7090627,
+   "lng": -62.2641456,
+   "visto_desde": "2026-10-23T15:40:11",
+   "nueva_en": "2026-10-23T15:40:11"
+  },
+  "94206": {
+   "id": "94206",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94206/Casa-en-Alquiler-en-Berutti-645-Macrocentro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Berutti 645, Macrocentro, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 900000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0a7f99d16a8ab2ae731f965efbe769a.jpg",
+   "lat": -38.7272249,
+   "lng": -62.2634674,
+   "visto_desde": "2026-10-28T11:51:56",
+   "nueva_en": "2026-10-28T11:51:56"
+  },
   "92850": {
    "id": "92850",
    "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
@@ -135,6 +105,36 @@
    "lng": -62.2660986,
    "visto_desde": "2026-09-25T23:53:10",
    "nueva_en": "2026-09-25T23:53:10"
+  },
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 2500000,
+   "dormitorios": 3,
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
+  },
+  "96638": {
+   "id": "96638",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96638/Casa-en-Alquiler-en-Colombia-917-Villa-Floresta-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Colombia 917, Villa Floresta, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1200000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1ee4e19b9ace6f0ac6f9b91671cafb42.jpg",
+   "lat": -38.6943401,
+   "lng": -62.2712044,
+   "visto_desde": "2026-12-23T12:54:03",
+   "nueva_en": "2026-12-23T12:54:03"
   },
   "94431": {
    "id": "94431",
@@ -2520,21 +2520,6 @@
    "lng": -62.2158487,
    "visto_desde": "2026-11-26T16:02:20",
    "nueva_en": "2026-11-26T16:02:20"
-  },
-  "96521": {
-   "id": "96521",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96521/Casa-en-Alquiler-en-Pesquero-Narwall-3015-Villa-Esperanza-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Pesquero Narwall 3015, Villa Esperanza, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 550000,
-   "dormitorios": 2,
-   "inmobiliaria": "VALERIA GUZMAN INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/09fac2d522d15dda5a670ceffa1cdbb1.jpeg",
-   "lat": -38.7470885,
-   "lng": -62.2372434,
-   "visto_desde": "2026-12-19T20:47:56",
-   "nueva_en": "2026-12-19T20:47:56"
   },
   "93608": {
    "id": "93608",

@@ -1,6 +1,36 @@
 {
- "actualizado": "2026-12-28T21:24:05",
+ "actualizado": "2026-12-29T04:35:01",
  "propiedades": {
+  "16454": {
+   "id": "16454",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 850000,
+   "dormitorios": 3,
+   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
+   "lat": -38.7388768,
+   "lng": -62.2769225,
+   "visto_desde": "2026-12-07T17:55:43",
+   "nueva_en": "2026-12-07T17:55:43"
+  },
+  "94205": {
+   "id": "94205",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1100000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
+   "lat": -38.7087665,
+   "lng": -62.2753988,
+   "visto_desde": "2026-10-28T02:03:30",
+   "nueva_en": "2026-10-28T02:03:30"
+  },
   "94044": {
    "id": "94044",
    "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
@@ -31,20 +61,20 @@
    "visto_desde": "2026-10-09T12:18:42",
    "nueva_en": "2026-10-09T12:18:42"
   },
-  "16454": {
-   "id": "16454",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+  "96638": {
+   "id": "96638",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96638/Casa-en-Alquiler-en-Colombia-917-Villa-Floresta-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Colombia 917, Villa Floresta, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 850000,
-   "dormitorios": 3,
-   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
-   "lat": -38.7388768,
-   "lng": -62.2769225,
-   "visto_desde": "2026-12-07T17:55:43",
-   "nueva_en": "2026-12-07T17:55:43"
+   "precio": 1200000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1ee4e19b9ace6f0ac6f9b91671cafb42.jpg",
+   "lat": -38.6943401,
+   "lng": -62.2712044,
+   "visto_desde": "2026-12-23T12:54:03",
+   "nueva_en": "2026-12-23T12:54:03"
   },
   "92850": {
    "id": "92850",
@@ -60,51 +90,6 @@
    "lng": -62.2660986,
    "visto_desde": "2026-09-25T23:53:10",
    "nueva_en": "2026-09-25T23:53:10"
-  },
-  "96110": {
-   "id": "96110",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 900000,
-   "dormitorios": 2,
-   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
-   "lat": -38.7114489,
-   "lng": -62.2467859,
-   "visto_desde": "2026-12-10T21:39:14",
-   "nueva_en": "2026-12-10T21:39:14"
-  },
-  "94205": {
-   "id": "94205",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94205/Casa-en-Alquiler-en-Zelarrayan-950-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Zelarrayan 950, Universitario, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1100000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eea6c148d8125fa5fa90a4c9be212161.jpg",
-   "lat": -38.7087665,
-   "lng": -62.2753988,
-   "visto_desde": "2026-10-28T02:03:30",
-   "nueva_en": "2026-10-28T02:03:30"
-  },
-  "96638": {
-   "id": "96638",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96638/Casa-en-Alquiler-en-Colombia-917-Villa-Floresta-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Colombia 917, Villa Floresta, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1200000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1ee4e19b9ace6f0ac6f9b91671cafb42.jpg",
-   "lat": -38.6943401,
-   "lng": -62.2712044,
-   "visto_desde": "2026-12-23T12:54:03",
-   "nueva_en": "2026-12-23T12:54:03"
   },
   "96710": {
    "id": "96710",
@@ -901,21 +886,6 @@
    "visto_desde": "2026-10-21T15:52:04",
    "nueva_en": "2026-10-21T15:52:04"
   },
-  "94540": {
-   "id": "94540",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94540/Casa-en-Alquiler-en-Falcón-90-Colon-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Falcón 90, Colon, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 680000,
-   "dormitorios": 2,
-   "inmobiliaria": "PATRICIA PEREZ PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/ce9fe36339567add719769ad465dcd48.jpg",
-   "lat": -38.7302774,
-   "lng": -62.2791798,
-   "visto_desde": "2026-11-03T18:15:41",
-   "nueva_en": "2026-11-03T18:15:41"
-  },
   "95454": {
    "id": "95454",
    "url": "https://www.bahiablancapropiedades.com/propiedad/95454/Casa-en-Alquiler-en-Montevideo-1348-Bahía-Blanca",
@@ -1200,6 +1170,21 @@
    "lng": -62.2703254,
    "visto_desde": "2026-11-12T18:44:10",
    "nueva_en": "2026-11-12T18:44:10"
+  },
+  "96110": {
+   "id": "96110",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Yapeyu 1301, Bella Vista, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 900000,
+   "dormitorios": 2,
+   "inmobiliaria": "LORENA BRUNO PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4d36e89f9f4daaf5d41b9851a22a2a4f.jpeg",
+   "lat": -38.7114489,
+   "lng": -62.2467859,
+   "visto_desde": "2026-12-10T21:39:14",
+   "nueva_en": "2026-12-10T21:39:14"
   },
   "93496": {
    "id": "93496",

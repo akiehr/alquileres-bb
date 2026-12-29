@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:15:13",
+ "actualizado": "2026-12-29T18:37:43",
  "propiedades": {
   "92850": {
    "id": "92850",
@@ -16,20 +16,20 @@
    "visto_desde": "2026-09-25T23:53:10",
    "nueva_en": "2026-09-25T23:53:10"
   },
-  "16454": {
-   "id": "16454",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 850000,
+   "precio": 2200000,
    "dormitorios": 3,
-   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
-   "lat": -38.7388768,
-   "lng": -62.2769225,
-   "visto_desde": "2026-12-07T17:55:43",
-   "nueva_en": "2026-12-07T17:55:43"
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
   },
   "96638": {
    "id": "96638",
@@ -45,21 +45,6 @@
    "lng": -62.2712044,
    "visto_desde": "2026-12-23T12:54:03",
    "nueva_en": "2026-12-23T12:54:03"
-  },
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 2200000,
-   "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
   },
   "94044": {
    "id": "94044",
@@ -90,6 +75,21 @@
    "lng": -62.2753988,
    "visto_desde": "2026-10-28T02:03:30",
    "nueva_en": "2026-10-28T02:03:30"
+  },
+  "16454": {
+   "id": "16454",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 850000,
+   "dormitorios": 3,
+   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
+   "lat": -38.7388768,
+   "lng": -62.2769225,
+   "visto_desde": "2026-12-07T17:55:43",
+   "nueva_en": "2026-12-07T17:55:43"
   },
   "85080": {
    "id": "85080",
@@ -1650,21 +1650,6 @@
    "lng": -62.2654522,
    "visto_desde": "2026-12-27T12:23:08",
    "nueva_en": "2026-12-27T12:23:08"
-  },
-  "96215": {
-   "id": "96215",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96215/Casa-en-Alquiler-en-Bermudez-3956-Millamapu-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Bermudez 3956, Millamapu, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1100000,
-   "dormitorios": 2,
-   "inmobiliaria": "CALZADA INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/e54086b306cc2fecc33fa887e1ba6d55.jpeg",
-   "lat": -38.7007823,
-   "lng": -62.21204479999999,
-   "visto_desde": "2026-12-14T23:56:56",
-   "nueva_en": "2026-12-14T23:56:56"
   },
   "66114": {
    "id": "66114",

@@ -1,6 +1,36 @@
 {
- "actualizado": "2026-12-30T13:26:01",
+ "actualizado": "2026-12-30T18:19:19",
  "propiedades": {
+  "92850": {
+   "id": "92850",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1400000,
+   "dormitorios": 3,
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
+   "lat": -38.703574,
+   "lng": -62.2660986,
+   "visto_desde": "2026-09-25T23:53:10",
+   "nueva_en": "2026-09-25T23:53:10"
+  },
+  "94044": {
+   "id": "94044",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en ALEM 557, Universitario, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "U$S",
+   "precio": 2300,
+   "dormitorios": null,
+   "inmobiliaria": "FILIPPONE PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/7c89e7af11de8d9a90521c4146ef1383.jpeg",
+   "lat": -38.7090627,
+   "lng": -62.2641456,
+   "visto_desde": "2026-10-23T15:40:11",
+   "nueva_en": "2026-10-23T15:40:11"
+  },
   "16454": {
    "id": "16454",
    "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
@@ -31,21 +61,6 @@
    "visto_desde": "2026-10-28T02:03:30",
    "nueva_en": "2026-10-28T02:03:30"
   },
-  "96638": {
-   "id": "96638",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96638/Casa-en-Alquiler-en-Colombia-917-Villa-Floresta-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Colombia 917, Villa Floresta, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1200000,
-   "dormitorios": 2,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1ee4e19b9ace6f0ac6f9b91671cafb42.jpg",
-   "lat": -38.6943401,
-   "lng": -62.2712044,
-   "visto_desde": "2026-12-23T12:54:03",
-   "nueva_en": "2026-12-23T12:54:03"
-  },
   "58078": {
    "id": "58078",
    "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
@@ -61,35 +76,65 @@
    "visto_desde": "2026-10-09T12:18:42",
    "nueva_en": "2026-10-09T12:18:42"
   },
-  "94044": {
-   "id": "94044",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en ALEM 557, Universitario, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "U$S",
-   "precio": 2300,
-   "dormitorios": null,
-   "inmobiliaria": "FILIPPONE PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/7c89e7af11de8d9a90521c4146ef1383.jpeg",
-   "lat": -38.7090627,
-   "lng": -62.2641456,
-   "visto_desde": "2026-10-23T15:40:11",
-   "nueva_en": "2026-10-23T15:40:11"
-  },
-  "92850": {
-   "id": "92850",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
+  "96638": {
+   "id": "96638",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96638/Casa-en-Alquiler-en-Colombia-917-Villa-Floresta-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Colombia 917, Villa Floresta, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 1400000,
+   "precio": 1200000,
+   "dormitorios": 2,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/1ee4e19b9ace6f0ac6f9b91671cafb42.jpg",
+   "lat": -38.6943401,
+   "lng": -62.2712044,
+   "visto_desde": "2026-12-23T12:54:03",
+   "nueva_en": "2026-12-23T12:54:03"
+  },
+  "96818": {
+   "id": "96818",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96818/Casa-en-Alquiler-en-Donado-426-Centro-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Donado 426, Centro, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 750000,
+   "dormitorios": 2,
+   "inmobiliaria": "PILOTTI PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/b29e4cef083f91c470baebee5fa7cbb3.jpeg",
+   "lat": -38.724665,
+   "lng": -62.26954550000001,
+   "visto_desde": "2026-12-30T18:19:19",
+   "nueva_en": "2026-12-30T18:19:19"
+  },
+  "96819": {
+   "id": "96819",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96819/Casa-en-Alquiler-en-Viamonte-1069-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Viamonte 1069,  Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1500000,
    "dormitorios": 3,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
-   "lat": -38.703574,
-   "lng": -62.2660986,
-   "visto_desde": "2026-09-25T23:53:10",
-   "nueva_en": "2026-09-25T23:53:10"
+   "inmobiliaria": "GERESPO INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/c376286c66f66ff31ae9bc4117f75500.jpeg",
+   "lat": -38.7134429,
+   "lng": -62.28387639999999,
+   "visto_desde": "2026-12-30T18:19:19",
+   "nueva_en": "2026-12-30T18:19:19"
+  },
+  "96815": {
+   "id": "96815",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/96815/Casa-en-Alquiler-en-H-Irigoyen-805-Napostá-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en H. Irigoyen 805, Napostá, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1700000,
+   "dormitorios": 3,
+   "inmobiliaria": "STRIZZI SIRACUSA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/b4562e0779dcee098f22caf272966fee.jpg",
+   "lat": -38.71059640000001,
+   "lng": -62.2569634,
+   "visto_desde": "2026-12-30T18:19:19",
+   "nueva_en": "2026-12-30T18:19:19"
   },
   "95547": {
    "id": "95547",
@@ -270,21 +315,6 @@
    "lng": -62.2665993,
    "visto_desde": "2026-08-10T21:43:42",
    "nueva_en": "2026-08-10T21:43:42"
-  },
-  "95840": {
-   "id": "95840",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/95840/Casa-en-Alquiler-en-Cordoba-3500-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Cordoba 3500,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 2000000,
-   "dormitorios": 4,
-   "inmobiliaria": "PANCIROLI BRUNY PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/60b311a19df34d3405cbdf2608c956cd.jpeg",
-   "lat": -38.6795486,
-   "lng": -62.2447329,
-   "visto_desde": "2026-12-03T05:55:57",
-   "nueva_en": "2026-12-03T05:55:57"
   },
   "85080": {
    "id": "85080",
@@ -796,21 +826,6 @@
    "visto_desde": "2026-07-31T22:28:38",
    "nueva_en": null
   },
-  "96518": {
-   "id": "96518",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96518/Casa-en-Alquiler-en-TUCUMAN-600-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en TUCUMAN 600, Macrocentro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1800000,
-   "dormitorios": 3,
-   "inmobiliaria": "LARRABURU & ASOCIADOS CONSULTORA INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/beb4794bcf540c1cbdc8e902ff893a19.jpeg",
-   "lat": -38.719294,
-   "lng": -62.28075719999999,
-   "visto_desde": "2026-12-19T17:57:46",
-   "nueva_en": "2026-12-19T17:57:46"
-  },
   "94711": {
    "id": "94711",
    "url": "https://www.bahiablancapropiedades.com/propiedad/94711/Casa-en-Alquiler-en-Martiniano-Rodriguez-69-Centro-Bahía-Blanca",
@@ -1081,21 +1096,6 @@
    "visto_desde": "2026-10-26T11:54:32",
    "nueva_en": "2026-10-26T11:54:32"
   },
-  "96071": {
-   "id": "96071",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96071/Casa-en-Alquiler-en-Patricios-100-Macrocentro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Patricios 100, Macrocentro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1500000,
-   "dormitorios": 3,
-   "inmobiliaria": "BOCHILE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/38d174e2ec014b8be8e5b82270bc3e31.jpg",
-   "lat": -38.7149,
-   "lng": -62.275072,
-   "visto_desde": "2026-12-09T19:43:19",
-   "nueva_en": "2026-12-09T19:43:19"
-  },
   "96675": {
    "id": "96675",
    "url": "https://www.bahiablancapropiedades.com/propiedad/96675/Casa-en-Alquiler-en-Remedios-De-Escalada-1841-Sanchez-Elia-Bahía-Blanca",
@@ -1335,21 +1335,6 @@
    "lng": -62.3360813,
    "visto_desde": "2026-12-18T20:58:14",
    "nueva_en": "2026-12-18T20:58:14"
-  },
-  "96403": {
-   "id": "96403",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96403/Casa-en-Alquiler-en-Indio-345-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Indio 345,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 700000,
-   "dormitorios": 1,
-   "inmobiliaria": "BOCHILE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/eef8ac105cc5bd47ad5a5fdc49eac5fd.jpg",
-   "lat": -38.692475,
-   "lng": -62.29118289999999,
-   "visto_desde": "2026-12-16T20:11:39",
-   "nueva_en": "2026-12-16T20:11:39"
   },
   "92353": {
    "id": "92353",
@@ -2266,21 +2251,6 @@
    "visto_desde": "2026-11-05T18:34:05",
    "nueva_en": "2026-11-05T18:34:05"
   },
-  "96184": {
-   "id": "96184",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96184/Casa-en-Alquiler-en-Mendoza-600-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Mendoza 600,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1200000,
-   "dormitorios": 3,
-   "inmobiliaria": "LIBERATORE SERVICIOS INMOBILIARIOS",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/cb80eec88d41fe5761bc3cdd33d20d7d.jpg",
-   "lat": -38.714956,
-   "lng": -62.2863392,
-   "visto_desde": "2026-12-11T22:41:05",
-   "nueva_en": "2026-12-11T22:41:05"
-  },
   "96110": {
    "id": "96110",
    "url": "https://www.bahiablancapropiedades.com/propiedad/96110/Casa-en-Alquiler-en-Yapeyu-1301-Bella-Vista-Bahía-Blanca",
@@ -2305,7 +2275,7 @@
    "precio": 850000,
    "dormitorios": null,
    "inmobiliaria": "MIRO PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/no-image.png",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/67ca3c5c1914effbe499ed59ef6b2050.jpeg",
    "lat": -38.7222793,
    "lng": -62.2987555,
    "visto_desde": "2026-12-22T17:52:44",

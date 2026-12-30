@@ -1,21 +1,6 @@
 {
- "actualizado": "2026-12-29T18:37:43",
+ "actualizado": "2026-12-30T00:14:10",
  "propiedades": {
-  "92850": {
-   "id": "92850",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1400000,
-   "dormitorios": 3,
-   "inmobiliaria": "MORALES PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
-   "lat": -38.703574,
-   "lng": -62.2660986,
-   "visto_desde": "2026-09-25T23:53:10",
-   "nueva_en": "2026-09-25T23:53:10"
-  },
   "58078": {
    "id": "58078",
    "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
@@ -45,6 +30,21 @@
    "lng": -62.2712044,
    "visto_desde": "2026-12-23T12:54:03",
    "nueva_en": "2026-12-23T12:54:03"
+  },
+  "16454": {
+   "id": "16454",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 850000,
+   "dormitorios": 3,
+   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
+   "lat": -38.7388768,
+   "lng": -62.2769225,
+   "visto_desde": "2026-12-07T17:55:43",
+   "nueva_en": "2026-12-07T17:55:43"
   },
   "94044": {
    "id": "94044",
@@ -76,20 +76,20 @@
    "visto_desde": "2026-10-28T02:03:30",
    "nueva_en": "2026-10-28T02:03:30"
   },
-  "16454": {
-   "id": "16454",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/16454/Casa-en-Alquiler-en-Pueyrredon-1595-San-Martin-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Pueyrredon 1595, San Martin, Bahía Blanca",
+  "92850": {
+   "id": "92850",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en 12 DE OCTUBRE 936, Universitario, Bahía Blanca",
    "tipo": "Casa",
    "moneda": "$",
-   "precio": 850000,
+   "precio": 1400000,
    "dormitorios": 3,
-   "inmobiliaria": "AMIGO TERRE INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/21ee076979f5b5c771552a38b30b8f53.jpg",
-   "lat": -38.7388768,
-   "lng": -62.2769225,
-   "visto_desde": "2026-12-07T17:55:43",
-   "nueva_en": "2026-12-07T17:55:43"
+   "inmobiliaria": "MORALES PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/a0920de2118e7ff050312364730991bd.jpg",
+   "lat": -38.703574,
+   "lng": -62.2660986,
+   "visto_desde": "2026-09-25T23:53:10",
+   "nueva_en": "2026-09-25T23:53:10"
   },
   "85080": {
    "id": "85080",
@@ -1156,21 +1156,6 @@
    "visto_desde": "2026-12-03T05:55:57",
    "nueva_en": "2026-12-03T05:55:57"
   },
-  "95842": {
-   "id": "95842",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/95842/Casa-en-Alquiler-en-Donado-400-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Donado 400,  Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1450000,
-   "dormitorios": 3,
-   "inmobiliaria": "GHERZI PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/5b51c47d29a4269511b6ab176126dc13.jpg",
-   "lat": -38.7243551,
-   "lng": -62.2694125,
-   "visto_desde": "2026-12-03T05:55:57",
-   "nueva_en": "2026-12-03T05:55:57"
-  },
   "95014": {
    "id": "95014",
    "url": "https://www.bahiablancapropiedades.com/propiedad/95014/Casa-en-Alquiler-Pago-Chico-Bahía-Blanca",
@@ -1275,21 +1260,6 @@
    "lng": -62.2634674,
    "visto_desde": "2026-10-28T11:51:56",
    "nueva_en": "2026-10-28T11:51:56"
-  },
-  "95849": {
-   "id": "95849",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/95849/Casa-en-Alquiler-en-Donado-400-Centro-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Donado 400, Centro, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1480000,
-   "dormitorios": 3,
-   "inmobiliaria": "MARIA T. NARVAEZ",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/93998832c269bdeaa64a36090da8ee7d.jpg",
-   "lat": -38.7243551,
-   "lng": -62.2694125,
-   "visto_desde": "2026-12-03T05:55:57",
-   "nueva_en": "2026-12-03T05:55:57"
   },
   "96071": {
    "id": "96071",

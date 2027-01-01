@@ -1,21 +1,6 @@
 {
- "actualizado": "2026-12-31T18:30:16",
+ "actualizado": "2027-01-01T00:05:14",
  "propiedades": {
-  "94390": {
-   "id": "94390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1500000,
-   "dormitorios": 3,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
-   "lat": -38.7313882,
-   "lng": -62.2627596,
-   "visto_desde": "2026-11-01T12:20:57",
-   "nueva_en": "2026-11-01T12:20:57"
-  },
   "94044": {
    "id": "94044",
    "url": "https://www.bahiablancapropiedades.com/propiedad/94044/Casa-en-Alquiler-en-ALEM-557-Universitario-Bahía-Blanca",
@@ -31,21 +16,6 @@
    "visto_desde": "2026-10-23T15:40:11",
    "nueva_en": "2026-10-23T15:40:11"
   },
-  "58078": {
-   "id": "58078",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 2200000,
-   "dormitorios": 3,
-   "inmobiliaria": "ROSELL INMOBILIARIA",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
-   "lat": -38.6986927,
-   "lng": -62.2344634,
-   "visto_desde": "2026-10-09T12:18:42",
-   "nueva_en": "2026-10-09T12:18:42"
-  },
   "92850": {
    "id": "92850",
    "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
@@ -60,6 +30,36 @@
    "lng": -62.2660986,
    "visto_desde": "2026-09-25T23:53:10",
    "nueva_en": "2026-09-25T23:53:10"
+  },
+  "94390": {
+   "id": "94390",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1500000,
+   "dormitorios": 3,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
+   "lat": -38.7313882,
+   "lng": -62.2627596,
+   "visto_desde": "2026-11-01T12:20:57",
+   "nueva_en": "2026-11-01T12:20:57"
+  },
+  "58078": {
+   "id": "58078",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/58078/Casa-en-Alquiler-en-Ramon-Y-Cajal-3185-Palos-Verdes-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Ramon Y Cajal 3185, Palos Verdes, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 2200000,
+   "dormitorios": 3,
+   "inmobiliaria": "ROSELL INMOBILIARIA",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/be5b0a1b273bcde81c8f2f26436b704a.jpeg",
+   "lat": -38.6986927,
+   "lng": -62.2344634,
+   "visto_desde": "2026-10-09T12:18:42",
+   "nueva_en": "2026-10-09T12:18:42"
   },
   "90479": {
    "id": "90479",

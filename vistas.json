@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T12:49:15",
+ "actualizado": "2027-01-02T19:10:24",
  "propiedades": {
   "94390": {
    "id": "94390",
@@ -1186,6 +1186,21 @@
    "visto_desde": "2026-10-11T18:30:36",
    "nueva_en": "2026-10-11T18:30:36"
   },
+  "90533": {
+   "id": "90533",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/90533/Casa-en-Alquiler-en-Yapeyu-1200-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Yapeyu 1200,  Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1300000,
+   "dormitorios": 2,
+   "inmobiliaria": "BAIELI PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/5913487a0d9a3deaa3a19cf6e616bcbc.jpg",
+   "lat": -38.71216769999999,
+   "lng": -62.24798389999999,
+   "visto_desde": "2027-01-02T19:10:24",
+   "nueva_en": "2027-01-02T19:10:24"
+  },
   "16997": {
    "id": "16997",
    "url": "https://www.bahiablancapropiedades.com/propiedad/16997/Casa-en-Alquiler-en-Juan-Molina-Y-Viamonte-Pacifico-Bahía-Blanca",
@@ -2115,21 +2130,6 @@
    "lng": -62.2781508,
    "visto_desde": "2026-11-16T14:20:09",
    "nueva_en": "2026-11-16T14:20:09"
-  },
-  "95377": {
-   "id": "95377",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/95377/Casa-en-Alquiler-en-Quinquela-Martin-4133-Villa-Hardin-Green-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Quinquela Martin 4133, Villa Hardin Green, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 850000,
-   "dormitorios": 2,
-   "inmobiliaria": "MONACO SERVICIOS INMOBILIARIOS",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/4edea471c99b69323ce46d0ceb1f4daf.jpeg",
-   "lat": null,
-   "lng": null,
-   "visto_desde": "2026-11-23T16:53:13",
-   "nueva_en": "2026-11-23T16:53:13"
   },
   "96426": {
    "id": "96426",

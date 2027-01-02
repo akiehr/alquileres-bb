@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T18:46:11",
+ "actualizado": "2027-01-02T00:30:34",
  "propiedades": {
   "94044": {
    "id": "94044",
@@ -31,21 +31,6 @@
    "visto_desde": "2026-10-09T12:18:42",
    "nueva_en": "2026-10-09T12:18:42"
   },
-  "94390": {
-   "id": "94390",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1500000,
-   "dormitorios": 3,
-   "inmobiliaria": "CAPPELLA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
-   "lat": -38.7313882,
-   "lng": -62.2627596,
-   "visto_desde": "2026-11-01T12:20:57",
-   "nueva_en": "2026-11-01T12:20:57"
-  },
   "92850": {
    "id": "92850",
    "url": "https://www.bahiablancapropiedades.com/propiedad/92850/Casa-en-Alquiler-en-12-DE-OCTUBRE-936-Universitario-Bahía-Blanca",
@@ -60,6 +45,21 @@
    "lng": -62.2660986,
    "visto_desde": "2026-09-25T23:53:10",
    "nueva_en": "2026-09-25T23:53:10"
+  },
+  "94390": {
+   "id": "94390",
+   "url": "https://www.bahiablancapropiedades.com/propiedad/94390/Casa-en-Alquiler-en-Thompson-903-Pedro-Pico-Bahía-Blanca",
+   "titulo": "Casa en Alquiler en Thompson 903, Pedro Pico, Bahía Blanca",
+   "tipo": "Casa",
+   "moneda": "$",
+   "precio": 1500000,
+   "dormitorios": 3,
+   "inmobiliaria": "CAPPELLA PROPIEDADES",
+   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/79b81a8aa4211fe123308fb7fe95f41e.jpg",
+   "lat": -38.7313882,
+   "lng": -62.2627596,
+   "visto_desde": "2026-11-01T12:20:57",
+   "nueva_en": "2026-11-01T12:20:57"
   },
   "96558": {
    "id": "96558",
@@ -90,21 +90,6 @@
    "lng": -62.2769225,
    "visto_desde": "2026-12-07T17:55:43",
    "nueva_en": "2026-12-07T17:55:43"
-  },
-  "96815": {
-   "id": "96815",
-   "url": "https://www.bahiablancapropiedades.com/propiedad/96815/Casa-en-Alquiler-en-H-Irigoyen-805-Napostá-Bahía-Blanca",
-   "titulo": "Casa en Alquiler en H. Irigoyen 805, Napostá, Bahía Blanca",
-   "tipo": "Casa",
-   "moneda": "$",
-   "precio": 1700000,
-   "dormitorios": 3,
-   "inmobiliaria": "STRIZZI SIRACUSA PROPIEDADES",
-   "imagen": "https://www.bahiablancapropiedades.com/assets/img/propiedades/thumbs/b4562e0779dcee098f22caf272966fee.jpg",
-   "lat": -38.71059640000001,
-   "lng": -62.2569634,
-   "visto_desde": "2026-12-30T18:19:19",
-   "nueva_en": "2026-12-30T18:19:19"
   },
   "95531": {
    "id": "95531",
